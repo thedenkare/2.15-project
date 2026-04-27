@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunnyside Agency</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <header class="relative h-screen bg-[#3ebfff] bg-cover bg-center flex flex-col items-center" 
+            style="background-image: url('images/ima');">
+        
+        <nav class="w-full flex items-center justify-between p-8 md:px-12 relative z-50">
+            <div class="text-white text-3xl font-bold lowercase tracking-tighter">sunnyside</div>
+            
+            <ul class="hidden md:flex items-center gap-10 text-white font-medium">
+                <li><a href="#" class="hover:text-white/80 transition">About</a></li>
+                <li><a href="#" class="hover:text-white/80 transition">Services</a></li>
+                <li><a href="#" class="hover:text-white/80 transition">Projects</a></li>
+                <li><a href="#" class="bg-white text-black font-serif px-8 py-4 rounded-full hover:bg-white/30 hover:text-white uppercase text-sm transition">Contact</a></li>
+            </ul>
+
+            <button id="menu-btn" class="md:hidden text-white">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+
+            <div id="menu" class="hidden absolute top-24 left-8 right-8 bg-white flex flex-col items-center py-10 gap-8 shadow-2xl rounded-sm md:hidden">
+                <div class="absolute -top-6 right-0 w-0 h-0 border-l-[24px] border-l-transparent border-b-[24px] border-b-white"></div>
+                <a href="#" class="text-slate-500 text-xl">About</a>
+                <a href="#" class="text-slate-500 text-xl">Services</a>
+                <a href="#" class="text-slate-500 text-xl">Projects</a>
+                <a href="#" class="bg-yellow-400 text-black font-serif px-8 py-4 rounded-full uppercase text-sm">Contact</a>
+            </div>
+        </nav>
+
+        <div class="mt-24 md:mt-32 text-center px-4">
+            <h1 class="text-white text-5xl md:text-7xl font-black uppercase tracking-[0.25em] mb-16">We are creatives</h1>
+            <div class="flex justify-center">
+                <svg width="36" height="114" xmlns="http://www.w3.org/2000/svg"><g stroke="#FFF" stroke-width="6" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"><path d="M18 3v100M3 95.484l15 15 15-15"/></g></svg>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="grid grid-cols-1 md:grid-cols-2">
+            <div class="order-2 md:order-1 flex flex-col justify-center px-8 py-16 md:p-32 text-center md:text-left">
+                <h2 class="text-4xl md:text-5xl font-black text-slate-900 mb-8 leading-tight">Transform your brand</h2>
+                <p class="text-slate-500 text-lg leading-relaxed mb-10">We are a full-service creative agency specializing in helping brands grow fast. Engage your clients through compelling visuals that do most of the marketing for you.</p>
+                <a href="#" class="font-serif font-black uppercase relative inline-block group w-max mx-auto md:mx-0">
+                    Learn more
+                    <div class="absolute -bottom-1 -z-10 w-[110%] h-3 bg-yellow-200/60 rounded-full left-[-5%] group-hover:bg-yellow-200 transition"></div>
+                </a>
+            </div>
+            <div class="order-1 md:order-2 h-[400px] md:h-auto bg-cover bg-center" style="background-image: url('images/desktop/image-transform.jpg');"></div>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-2">
+            <div class="h-[400px] md:h-auto bg-cover bg-center" style="background-image: url('images/desktop/image-stand-out.jpg');"></div>
+            <div class="flex flex-col justify-center px-8 py-16 md:p-32 text-center md:text-left">
+                <h2 class="text-4xl md:text-5xl font-black text-slate-900 mb-8 leading-tight">Stand out to the right audience</h2>
+                <p class="text-slate-500 text-lg leading-relaxed mb-10">Using a collaborative formula of designers, researchers, photographers, videographers, and copywriters, we’ll build and extend your brand in digital places.</p>
+                <a href="#" class="font-serif font-black uppercase relative inline-block group w-max mx-auto md:mx-0">
+                    Learn more
+                    <div class="absolute -bottom-1 -z-10 w-[110%] h-3 bg-red-200/60 rounded-full left-[-5%] group-hover:bg-red-200 transition"></div>
+                </a>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-2">
+            <div class="h-[600px] bg-cover bg-center flex flex-col justify-end items-center pb-16 px-6 text-center" style="background-image: url('images/desktop/image-graphic-design.jpg');">
+                <h3 class="font-serif text-3xl font-black text-[#25564b] mb-6">Graphic Design</h3>
+                <p class="text-[#25564b] max-w-sm leading-relaxed">Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients’ attention.</p>
+            </div>
+            <div class="h-[600px] bg-cover bg-center flex flex-col justify-end items-center pb-16 px-6 text-center" style="background-image: url('images/desktop/image-photography.jpg');">
+                <h3 class="font-serif text-3xl font-black text-[#19536b] mb-6">Photography</h3>
+                <p class="text-[#19536b] max-w-sm leading-relaxed">Increase your credibility by getting the most stunning, high-quality photos that improve your business image.</p>
+            </div>
+        </section>
+
+        <section class="py-24 px-6 md:py-40 text-center">
+            <h4 class="font-serif text-slate-400 uppercase tracking-[0.3em] font-bold mb-20">Client Testimonials</h4>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-16 max-w-6xl mx-auto">
+                <div class="flex flex-col items-center">
+                    <img src="images/image-emily.jpg" class="w-16 rounded-full mb-12">
+                    <p class="text-slate-600 mb-8 leading-relaxed">We put our trust in Sunnyside and they delivered, making sure our needs were met and deadlines were always hit.</p>
+                    <h5 class="font-serif font-black text-lg">Emily R.</h5>
+                    <p class="text-slate-400 text-sm mt-2">Marketing Director</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <img src="images/image-thomas.jpg" class="w-16 rounded-full mb-12">
+                    <p class="text-slate-600 mb-8 leading-relaxed">Sunnyside’s enthusiasm coupled with their keen interest in our brand’s success made it a satisfying experience.</p>
+                    <h5 class="font-serif font-black text-lg">Thomas S.</h5>
+                    <p class="text-slate-400 text-sm mt-2">Chief Operating Officer</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <img src="images/image-jennie.jpg" class="w-16 rounded-full mb-12">
+                    <p class="text-slate-600 mb-8 leading-relaxed">Incredible end result! Our sales increased over 400% when we worked with Sunnyside. Highly recommended!</p>
+                    <h5 class="font-serif font-black text-lg">Jennie F.</h5>
+                    <p class="text-slate-400 text-sm mt-2">Business Owner</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-2 md:grid-cols-4">
+            <div class="aspect-square bg-cover bg-center" style="background-image: url('C:\Users\Den\Downloads\sunnyside-agency-landing-page-main\sunnyside-agency-landing-page-main\images\mobile\image-milk.jpg');"></div>
+            <div class="aspect-square bg-cover bg-center" style="background-image: url('C:\Users\Den\Downloads\sunnyside-agency-landing-page-main\sunnyside-agency-landing-page-main\images\mobile\image-orange.jpg');"></div>
+            <div class="aspect-square bg-cover bg-center" style="background-image: url('C:\Users\Den\Downloads\sunnyside-agency-landing-page-main\sunnyside-agency-landing-page-main\images\mobile\image-cone.jpg');"></div>
+            <div class="aspect-square bg-cover bg-center" style="background-image: url('C:\Users\Den\Downloads\sunnyside-agency-landing-page-main\sunnyside-agency-landing-page-main\images\mobile\image-sugar.jpg');"></div>
+        </section>
+    </main>
+
+    <footer class="bg-[#90d4c5] py-16 flex flex-col items-center">
+        <h2 class="text-[#2c7566] text-3xl font-black mb-10 tracking-tighter">sunnyside</h2>
+        <div class="flex gap-10 mb-20 text-[#458c7e] font-bold">
+            <a href="#" class="hover:text-white transition">About</a>
+            <a href="#" class="hover:text-white transition">Services</a>
+            <a href="#" class="hover:text-white transition">Projects</a>
+        </div>
+        <div class="flex gap-6 text-[#2c7566]">
+            <div class="w-6 h-6 bg-[#2c7566]"></div>
+            <div class="w-6 h-6 bg-[#2c7566]"></div>
+            <div class="w-6 h-6 bg-[#2c7566]"></div>
+            <div class="w-6 h-6 bg-[#2c7566]"></div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const menu = document.getElementById('menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
